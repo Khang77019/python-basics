@@ -1,4 +1,4 @@
-# PHẦN B
+# PHẦN A
 ten_hang = " ban phim co "
 don_gia = 850000
 so_luong = 2
