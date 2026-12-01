@@ -55,3 +55,42 @@ python lesson_2_2_a.py
 - **Spaces are not accepted:** an input like `" 25 "` is rejected because spaces are not digits. A future improvement is to clean the input with `.strip()` first.
 - **Integer money:** prices are stored as integers (Vietnamese dong has no smaller unit), which avoids floating-point errors such as `0.1 + 0.2 = 0.30000000000000004`.
 - **Rounding:** floor division (`//`) drops the fractional part, so the discount amount is rounded down.
+## Lesson 2.3: Logical Operators
+
+### 1. lesson_2_3_a.py - Logical Operations
+
+Practice five logical operations:
+
+- AND: `p and q`
+- OR: `p or q`
+- Implication: `not p or q`
+- Biconditional: `p == q`
+- XOR: `p != q`
+
+The program accepts `co` or `khong` and converts
+the input into Boolean values.
+
+Invalid inputs are rejected.
+
+### 2. lesson_2_3_b.py - Free Shipping
+
+A customer receives free shipping when:
+
+- The customer is a member AND the order total
+  is at least 300,000 VND.
+
+OR
+
+- The order total is at least 1,000,000 VND.
+
+The program validates membership input and
+checks whether the order total is a valid integer.
+
+### 3. De Morgan's Second Law
+
+Truth table proof:
+
+`not (p or q) == (not p and not q)`
+
+Both expressions produce identical results
+for all four possible combinations of p and q.
