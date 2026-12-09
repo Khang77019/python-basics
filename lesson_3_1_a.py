@@ -7,7 +7,7 @@ while True:
         if 1 <= n <= 1000:
             print("dữ liệu hợp lệ")
             break
-        else:
-            print("Mời nhập lại, chỉ nhận từ 1 đến 1000 ")
+    else:
+        print("Mời nhập lại, chỉ nhận từ 1 đến 1000 ")
             
 print(n, "sau", attemt , "lần")
