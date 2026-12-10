@@ -94,3 +94,12 @@ Truth table proof:
 
 Both expressions produce identical results
 for all four possible combinations of p and q.
+
+Each exercise is a short command-line program. The focus is on understanding the basics: variables, data types, operators, conditions, loops and input validation.
+
+| `lesson_3_1_a.py` | `while` loop | Asks for a quantity from 1 to 1000 until the input is valid, then prints how many attempts it took. |
+| `lesson_3_1_b.py` | `while` loop with a stop word | Reads item prices until the user types `xong`, ignores invalid prices, then prints the number of items and the total. |
+| `lesson_3_1_c.py` | Loops and binary numbers | Converts a number from 0 to 255 into an 8-bit binary string using `//` and `%`. |
+| `lesson_3_2_a.py` | `for` loop and `range()` | Prints the multiplication table (1 to 10) of a number from 1 to 12. |
+| `lesson_3_2_b.py` | `for` loop, `range()` with a step | Sums 1 to N with a loop, checks it against the formula N(N+1)/2, and sums the even numbers up to N. |
+| `lesson_3_2_c.py` | `for` loop over a string | Reads a binary string, counts the 1 bits and converts it to a decimal number with a loop. |
