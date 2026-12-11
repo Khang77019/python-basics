@@ -103,3 +103,6 @@ Each exercise is a short command-line program. The focus is on understanding the
 | `lesson_3_2_a.py` | `for` loop and `range()` | Prints the multiplication table (1 to 10) of a number from 1 to 12. |
 | `lesson_3_2_b.py` | `for` loop, `range()` with a step | Sums 1 to N with a loop, checks it against the formula N(N+1)/2, and sums the even numbers up to N. |
 | `lesson_3_2_c.py` | `for` loop over a string | Reads a binary string, counts the 1 bits and converts it to a decimal number with a loop. |
+
+| `lesson_3_3_a.py` | Sets | Builds the multiples of 3 and 5 up to 30 as sets, prints their union, intersection, differences and complement, then checks the inclusion-exclusion rule and De Morgan's law. |
+| `lesson_3_3_b.py` | Sets in a business example | Uses set operations on customer groups to find who bought which products, who bought nothing, and the Jaccard similarity of two groups. |
