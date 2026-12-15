@@ -106,3 +106,4 @@ Each exercise is a short command-line program. The focus is on understanding the
 
 | `lesson_3_3_a.py` | Sets | Builds the multiples of 3 and 5 up to 30 as sets, prints their union, intersection, differences and complement, then checks the inclusion-exclusion rule and De Morgan's law. |
 | `lesson_3_3_b.py` | Sets in a business example | Uses set operations on customer groups to find who bought which products, who bought nothing, and the Jaccard similarity of two groups. |
+
