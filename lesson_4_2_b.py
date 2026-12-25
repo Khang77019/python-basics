@@ -28,6 +28,13 @@ def ask_whole_number(message, low, high):
             return int(chu_nhap)
         print("Sai rồi! Vui lòng nhập số từ", low, "đến", high)
 
+assert cost_per_box(8500) == 102000
+assert cost_per_box(8500, 24) == 204000
+assert wholesale_total(10, 102000) == 1020000
+assert wholesale_total(10, 102000, 5) == 969000
+assert wholesale_total(3, 102000, 10) == 275400
+assert wholesale_total(boxes=3, price_per_box=102000, discount_percent=10) == 275400
+
 def main():
     gia_sp = ask_whole_number("Nhập giá 1 sản phẩm (1 - 1000000): ", 1, 1000000)
     so_thung = ask_whole_number("Nhập số thùng (1 - 10000): ", 1, 10000)
@@ -46,9 +53,3 @@ def main():
 if __name__ == "__main__":
     main()
 
-assert cost_per_box(8500) == 102000
-assert cost_per_box(8500, 24) == 204000
-assert wholesale_total(10, 102000) == 1020000
-assert wholesale_total(10, 102000, 5) == 969000
-assert wholesale_total(3, 102000, 10) == 275400
-assert wholesale_total(boxes=3, price_per_box=102000, discount_percent=10) == 275400

@@ -30,6 +30,13 @@ def ask_whole_number(message, low, high):
             return int(chu_nhap)
         print("sai rồi, vui lòng nhập từ ", low, "đén ", high)
 
+assert split_boxes(30) == (2, 6)
+assert split_boxes(30, 10) == (3, 0)
+assert split_boxes(5) == (0, 5)
+assert count_notes(38000, 20000) == (1, 18000)
+assert count_notes(1500, 2000) == (0, 1500)
+assert count_notes(250000, 100000) == (2, 50000)
+
 def main():
     so_luong = ask_whole_number("Nhập số lượng (1 - 10000): ", 1,10000)
     tien_thoi = ask_whole_number("Nhập tiền thối ( 0 - 10000000): ",0,10000000)
@@ -46,15 +53,8 @@ def main():
         so_to, tien_sau = count_notes(con_lai, note)
         if so_to >= 1:
             print(f"{so_to} x {note}")
-        con_lai = tien_thoi
+        con_lai = tien_sau
     print(f"Lẻ: {con_lai}")
 
 if __name__ == "__main__":
     main()
-
-assert split_boxes(30) == (2, 6)
-assert split_boxes(30, 10) == (3, 0)
-assert split_boxes(5) == (0, 5)
-assert count_notes(38000, 20000) == (1, 18000)
-assert count_notes(1500, 2000) == (0, 1500)
-assert count_notes(250000, 100000) == (2, 50000)

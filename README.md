@@ -107,25 +107,3 @@ Each exercise is a short command-line program. The focus is on understanding the
 | `lesson_3_3_a.py` | Sets | Builds the multiples of 3 and 5 up to 30 as sets, prints their union, intersection, differences and complement, then checks the inclusion-exclusion rule and De Morgan's law. |
 | `lesson_3_3_b.py` | Sets in a business example | Uses set operations on customer groups to find who bought which products, who bought nothing, and the Jaccard similarity of two groups. |
 
-| File | Topic | What it does |
-|---|---|---|
-| `lesson_2_1.py` | Variables and data types | Prints five variables with their types, then joins strings and adds numbers. |
-| `lesson_2_2_a.py` | Floor division and modulo | Splits a number of boxes across trucks. |
-| `lesson_2_2_b.py` | Integer arithmetic | Calculates a discount using integers only. |
-| `lesson_2_3_a.py` | Propositional logic | Reads two yes/no answers and prints AND, OR, implication, biconditional and XOR. |
-| `lesson_2_3_b.py` | Combined conditions | Decides whether an order gets free shipping. |
-| `cash_register.py` | Basic arithmetic and conditions | Reads an item, quantity and money given, then prints the total and the change. |
-| `lesson_3_1_a.py` | `while` loop | Asks for a quantity from 1 to 1000 until the input is valid. |
-| `lesson_3_1_b.py` | `while` loop with a stop word | Reads item prices until `xong`, then prints the count and total. |
-| `lesson_3_1_c.py` | Loops and binary numbers | Converts a number from 0 to 255 into 8 binary digits. |
-| `lesson_3_2_a.py` | `for` loop and `range()` | Prints the multiplication table of a number. |
-| `lesson_3_2_b.py` | `range()` with a step | Sums 1 to N and checks the formula N(N+1)/2. |
-| `lesson_3_2_c.py` | `for` loop over a string | Counts 1 bits and converts a binary string to decimal. |
-| `lesson_3_3_a.py` | Sets | Builds multiples of 3 and 5 as sets and applies set operations. |
-| `lesson_3_3_b.py` | Sets in a business example | Finds customers by product using set operations. |
-| `lesson_4_1_a.py` | Functions | Validates input with functions and computes a line total. |
-| `lesson_4_1_b.py` | Functions calling functions | Computes discount, shipping fee and total to pay, checked with `assert`. |
-| `lesson_4_1_c.py` | Debugging functions | Three buggy functions, each fixed and verified with `assert`. |
-| `lesson_4_2_a.py` | Default parameters and multiple return values | Splits boxes and counts banknotes for change, using `main()`. |
-| `lesson_4_2_b.py` | Keyword arguments and `main()` | Computes the price per box and the total after discount. |
-| `lesson_4_2_c.py` | Debugging function definitions | Fixes three common function errors, each verified with `assert`. |
